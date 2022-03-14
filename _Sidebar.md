@@ -2,7 +2,7 @@
 
 * [Home](https://github.com/tommygorham/modern-cpu-gpu-programming/wiki)
 
-**Understanding Parallel Computing in HPC**
+Understanding Parallel Computing in HPC
 
 <!--- [Why we use C/C++ for this] (<linkwikipagehere>) --->
 <!--- Serial to Parallel speedup example --->
