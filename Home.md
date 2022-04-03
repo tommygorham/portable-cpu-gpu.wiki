@@ -5,7 +5,7 @@ Welcome to the Modern CPU-GPU Wiki Page, an effort to delineate contemporary hig
 As these systems, namely [_supercomputers_](https://en.wikipedia.org/wiki/Supercomputer), increase in scale and heterogeneity, so does the difficulty of efficiently leveraging a broader range of diversified compute resources. Thus, the increase in the number of heterogenous system architectures (meaning those that contain at least one accelerator such as a GPU), along with the variance in the manufacturer of the GPU chip itself (e.g., NVIDIA, AMD, Intel, etc.) have created new obstacles for large-scale scientific applications. These obstacles are primarily regarding the applications' development, maintenance, and capability to effectively exploit diverse system architectures in order to achieve theoretical performance in a hardware agnostic way.
 
 
-## In other words 
+## In Other Words 
 High performance computing applications currently have a large demand for solutions that can perform parallel execution on CPUs and/or GPUs, without having to rewrite thousands of lines of code to cope with the architecture of the system its running on.  
 
 ## An Intriguing Goal
