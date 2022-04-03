@@ -1,7 +1,22 @@
-Welcome to the Modern CPU-GPU Wiki Page, an effort to delineate contemporary programming practices on hybrid CPU-GPU systems.
-Topics below start with an exposition, followed by example programs and technical discussion of achieving both performance and portability on modern high-performance computing (HPC) architectures. 
+##Project Description
+Welcome to the Modern CPU-GPU Wiki Page, an effort to delineate contemporary high-performance computing practices on various CPU-GPU systems. 
 
-These programs are implemented in C++, and based on the Kokkos model from Sandia National Laboratories to abstract CPU and GPU targets. 
+##The Problem 
+As these systems, namely [_supercomputers_](https://en.wikipedia.org/wiki/Supercomputer), increase in scale and heterogeneity, so does the difficulty of efficiently leveraging a broader range of diversified compute resources. Thus, the increase in the number of heterogenous system architectures (meaning those that contain at least one accelerator such as a GPU), along with the variance in the manufacturer of the GPU chip itself (e.g., NVIDIA, AMD, Intel, etc.) have created new obstacles for large-scale scientific applications. These obstacles are primarily regarding the applications' development, maintenance, and capability to effectively exploit diverse system architectures in order to achieve theoretical performance in a hardware agnostic way.
+
+
+##In other words 
+High performance computing applications currently have a large demand for solutions that can perform parallel execution on CPUs and/or GPUs, without having to rewrite thousands of lines of code to cope with the architecture of the system its running on.  
+
+##An Intriguing Goal
+Create a unified programming model to simplify modern HPC codes by expressing generic parallelism via single-source implementations that are capable of leveraging any of the current and future heterogenous systems at compile-time.  
+
+##A Modern Solution 
+By utilizing [Kokkos](https://kokkos.org/) _(a C/C++ Performance Portability Programming Model_) designed by [Sandia National Laboratories](https://www.sandia.gov/), we can address the problem of increasing heterogeneity seen in modern systems by abstracting diverse CPU and GPU targets without losing performance. 
+
+
+To make use of this repository, I have included fundamental explanations of necessary topics, short and sweet example programs, technical discussions of certain implementations, and performance analysis of my results on different machine architectures. For advanced users that do not need an exposition, see the _build_ section to reproduce this analysis on a cluster of your own, and please, do not hesitate to let me know how your results compare! 
+
 ## Fundamental HPC Concepts
 
 ## CPU-GPU Programming with Kokkos
