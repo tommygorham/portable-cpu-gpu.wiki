@@ -1,6 +1,11 @@
 ## Project Description
 Welcome to the Modern CPU-GPU Wiki Page, an effort to delineate contemporary high-performance computing practices on various CPU-GPU systems. 
 
+## To Make Use Of This Repository
+**For Intermediate Users** I have included fundamental explanations of necessary topics, short and sweet example programs, technical discussions of certain implementations, and performance analysis of my results on different machine architectures. 
+
+**For Advanced Users** that do not need an exposition, you can view the program source code _here_, the performance analysis _here_, or you can jump to the _build section here_ to reproduce this analysis on a cluster of your own. Lastly, please do not hesitate to let me know how your results compare! 
+
 ## The Problem 
 As these systems, namely [_supercomputers_](https://en.wikipedia.org/wiki/Supercomputer), increase in scale and heterogeneity, so does the difficulty of efficiently leveraging a broader range of diversified compute resources. Thus, the increase in the number of heterogenous system architectures (meaning those that contain at least one accelerator such as a GPU), along with the variance in the manufacturer of the GPU chip itself (e.g., NVIDIA, AMD, Intel, etc.) have created new obstacles for large-scale scientific applications. These obstacles are primarily regarding the applications' development, maintenance, and capability to effectively exploit diverse system architectures in order to achieve theoretical performance in a hardware agnostic way.
 
@@ -13,9 +18,6 @@ Create a unified programming model to simplify modern HPC codes by expressing ge
 
 ## A Modern Solution 
 By utilizing [Kokkos](https://kokkos.org/) _(a C/C++ Performance Portability Programming Model_) designed by [Sandia National Laboratories](https://www.sandia.gov/), we can address the problem of increasing heterogeneity seen in modern systems by abstracting diverse CPU and GPU targets without losing performance. 
-
-
-To make use of this repository, I have included fundamental explanations of necessary topics, short and sweet example programs, technical discussions of certain implementations, and performance analysis of my results on different machine architectures. For advanced users that do not need an exposition, see the _build_ section to reproduce this analysis on a cluster of your own, and please, do not hesitate to let me know how your results compare! 
 
 ## Fundamental HPC Concepts
 
