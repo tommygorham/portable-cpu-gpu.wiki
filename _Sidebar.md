@@ -2,7 +2,7 @@
 * [Home](https://github.com/tommygorham/modern-cpu-gpu-programming/wiki)
 
 **Fundamental Concepts**
-
+* [What is HPC?](https://github.com/tommygorham/modern-cpu-gpu-programming/wiki/What-is-HPC%3F)
 
 **Understanding Parallel Computing in HPC**
 
