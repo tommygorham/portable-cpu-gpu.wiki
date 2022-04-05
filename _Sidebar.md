@@ -1,6 +1,8 @@
 **Wiki**
-
 * [Home](https://github.com/tommygorham/modern-cpu-gpu-programming/wiki)
+
+**Fundamental Concepts**
+
 
 **Understanding Parallel Computing in HPC**
 
