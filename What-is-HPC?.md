@@ -1,4 +1,6 @@
-High Performance Computing, or "HPC" for short, most generally refers to the practice of aggregating computing power in a way that delivers much higher performance in order to efficiently solve massive computational problems. [Tim Carroll explains this concept here](https://youtube.com/clip/UgkxvhVxVX7SwQTmMCVmlbqzdJHs5gueUdqE) by saying "A long time ago, early physicists realized if they could put more people onto a single problem, they could get the answers faster. Today, if one computer can solve a problem, 5000 computers can solve it even faster." This is the idea of HPC. Put simply,
+High Performance Computing, or "HPC" for short, most generally refers to the practice of aggregating computing power in a way that delivers much higher performance in order to efficiently solve massive computational problems. [Tim Carroll explains this concept here](https://youtube.com/clip/UgkxvhVxVX7SwQTmMCVmlbqzdJHs5gueUdqE) by saying "A long time ago, early physicists realized if they could put more people onto a single problem, they could get the answers faster. Today, if one computer can solve a problem, 5000 computers can solve it even faster." This is the idea of HPC. When we connect multiple computers together in this manner we have effectively created a _computer cluster_. More on this later.... 
+
+For now, the takeaway is simply
 
 >  more computers = more computational power = the ability to solve problems faster.
 
