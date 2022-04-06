@@ -20,7 +20,9 @@ For software developers, this meant to wait until the next generation of CPUs we
 However, since 2002, single-processor performance improvement has slowed to about 20% per year, and the increased power consumption from designing smaller transistors began to lead to increased heat and unreliable processors. Thus, around this time chip manufacturers began the approach of putting multiple processors on a single circuit as opposed to trying to make single-processors themselves faster. 
 
 ## The 21st Century Solution
-<img src="https://github.com/tommygorham/modern-cpu-gpu-programming/blob/main/wiki-images/singlecorevsmulti.png" height="150px" align="right"/>
+<p align="center">
+<img src="https://github.com/tommygorham/modern-cpu-gpu-programming/blob/main/wiki-images/singlecorevsmulti.png" height="150px"/>
+</p>
 
 Around 2005, microprocessor manufacturers had decided that the movement away from single cpu systems to *multi-core processors* where a _core_ = a _CPU_ was the road to increasing performance. 
 
