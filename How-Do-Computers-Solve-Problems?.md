@@ -4,7 +4,7 @@ Traditionally, computers (much like people) break a problem into a discrete seri
 3. Execute 
 is the pattern that the CPU follows from boot until it is powered off. This pattern is commonly referred to as the [instruction cycle](https://en.wikipedia.org/wiki/Instruction_cycle). 
 
-![Instruction Cycle](https://github.com/tommygorham/learningwiki/blob/main/images/distribution.png)
+![Instruction Cycle](https://github.com/tommygorham/modern-cpu-gpu-programming/blob/main/wiki-images/instrcycle.png)
 
 ## Serial Execution 
 When the CPU executes these instructions on a single computer that has a single Central Processing Unit (CPU) where each instruction is executed sequentially, it is called **serial execution**. Up until the early 2000s, single CPUs would yield about 50% more performance each year due to design changes (i.e., smaller transistors).
