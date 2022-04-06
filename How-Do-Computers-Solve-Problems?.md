@@ -5,7 +5,7 @@ Traditionally, computers (much like people) break a problem into a discrete seri
 is the pattern that the CPU follows from boot until it is powered off. This pattern is commonly referred to as the [instruction cycle](https://en.wikipedia.org/wiki/Instruction_cycle). 
 
 <p align="center">
-<img src="ttps://github.com/tommygorham/modern-cpu-gpu-programming/blob/main/wiki-images/instrcycle.png" height="250px"/>
+<img src="https://github.com/tommygorham/modern-cpu-gpu-programming/blob/main/wiki-images/instrcycle.png" height="250px"/>
 </p>
 
 
