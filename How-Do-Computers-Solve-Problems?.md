@@ -1,12 +1,10 @@
-Traditionally, computers (much like people) break a problem into a discrete series of instructions and then execute these instructions one after the other. _Retrieving_ these instructions, _decoding_ these instructions, and _executing_ these instructions is the job of the **C**entral **P**rocessing **U**nit or the *CPU* in every modern computer. This three-step cycle of 
-1. Retrieve (or fetch)
-2. Decode
-3. Execute 
-is the pattern that the CPU follows from boot until it is powered off. This pattern is commonly referred to as the [instruction cycle](https://en.wikipedia.org/wiki/Instruction_cycle). 
+Traditionally, computers (much like people) break a problem into a discrete series of instructions and then execute these instructions one after the other. _Retrieving_ these instructions, _decoding_ these instructions, and _executing_ these instructions is the job of the **C**entral **P**rocessing **U**nit or the **CPU** in every modern computer. 
 
 <p align="center">
 <img src="https://github.com/tommygorham/modern-cpu-gpu-programming/blob/main/wiki-images/instrcycle.png" height="250px"/>
 </p>
+
+This is the pattern that the CPU follows from boot until it is powered off, and the pattern itself is commonly referred to as the [instruction cycle](https://en.wikipedia.org/wiki/Instruction_cycle). 
 
 
 ## Serial Execution 
