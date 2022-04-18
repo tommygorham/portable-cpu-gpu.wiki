@@ -27,10 +27,10 @@ However, [since 2002, single-processor performance improvement has slowed to abo
 Around 2005, microprocessor manufacturers had decided that the movement away from single CPU systems to *multi-core processors* where a _core_ = a _CPU_ [was the new road to increasing performance](https://books.google.com/books/about/An_Introduction_to_Parallel_Programming.html?id=SEmfraJjvfwC#:~:text=Contents%20%20%201%20Why%20Parallel%20Computing%3F%20,SharedMemory%20Programming%20with%20OpenMP%20%20%20209%20) _(Ch.1, pg. 1)_. 
 
 The caveat here is that adding more CPU processors did not magically improve the performance of the vast
-majority of serial programs. Instead, exploiting the increased power of multiple processors on a single chip for increased performance required _parallelism_. Hence, an entirely new programming paradigm was established for writing applications to be run on multiple CPUs/cores. A very good parallel programming tutorial can be found [_here_](https://hpc.llnl.gov/documentation/tutorials/introduction-parallel-computing-tutorial##Whatis). 
+majority of serial programs. Instead, exploiting the increased power of multiple processors on a single chip for increased performance required _parallelism_. Hence, an entirely new programming paradigm was established for writing applications to be run on multiple CPUs/cores. A very good parallel programming tutorial can be found [_here_](https://hpc.llnl.gov/documentation/tutorials/introduction-parallel-computing-tutorial). 
 
 ## Parallel Computing 
-Put simply, [_parallel computing_](https://hpc.llnl.gov/documentation/tutorials/introduction-parallel-computing-tutorial##LimitsCosts) is the simultaneous use of multiple compute resources to solve a computational problem.
+Put simply, [_parallel computing_](https://hpc.llnl.gov/documentation/tutorials/introduction-parallel-computing-tutorial##Whatis) is the simultaneous use of multiple compute resources to solve a computational problem.
 
 . ​This requires an additional step at the beginning, when compared to serial execution. 
 
