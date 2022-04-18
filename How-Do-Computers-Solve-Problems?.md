@@ -32,13 +32,13 @@ majority of serial programs. Instead, exploiting the increased power of multiple
 ## Parallel Computing 
 Put simply, [_parallel computing_](https://hpc.llnl.gov/documentation/tutorials/introduction-parallel-computing-tutorial##Whatis) is the simultaneous use of multiple compute resources to solve a computational problem.
 
-. ​This requires an additional step at the beginning, when compared to serial execution. 
+​This requires an additional step at the beginning, when compared to serial execution. 
 
 1. Break the computational problem into discrete parts that can be solved concurrently ​
 
 2. Reduce each part of the problem further into a series of instructions ​
 
-3. Execute the instructions from each part simultaneously on multiple CPUs ​
+3. Execute the instructions from each part simultaneously on multiple cores/CPUs ​
 
 <p align="center">
 <img src="https://github.com/tommygorham/modern-cpu-gpu-programming/blob/main/wiki-images/parallelexecution.gif" width="600px"/>
