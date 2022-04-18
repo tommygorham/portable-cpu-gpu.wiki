@@ -1,16 +1,19 @@
 **Wiki**
 * [Home](https://github.com/tommygorham/modern-cpu-gpu-programming/wiki)
+<!--- Termiology ---> 
 
 **Fundamental Concepts**
 * [What is HPC?](https://github.com/tommygorham/modern-cpu-gpu-programming/wiki/What-is-HPC%3F)
 * [How Do Computers Solve Problems?](https://github.com/tommygorham/modern-cpu-gpu-programming/wiki/How-do-computers-solve-problems%3F)
+* Cores, Nodes, and Clusters 
+* Parallel hardware architectures and Programming Models 
+* [C++ and Parallel Programming](https://github.com/tommygorham/modern-cpu-gpu-programming/wiki/C---and-Parallel-Programming%3F)
 
-* C++ and Parallel Programming
 <!--- [Why we use C/C++ for this] (<linkwikipagehere>) --->
 <!--- Serial to Parallel speedup example --->
 <!--- Common Parallel Algorithms --->
 *The gpu, memory architectures, and programming models
-<!--- paralllel programming gpus is different than cpus --->
+<!--- parallel programming gpus is different than cpus --->
 <!--- Shared memory and Distributed memory architecture --->
 <!--- Programming model abstractions for different memory architectures --->
 <!--- Why Hybrid models are so important ---> 
