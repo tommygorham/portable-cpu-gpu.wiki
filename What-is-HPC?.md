@@ -21,7 +21,7 @@ The images below are from a [2020 systematic mapping study](https://www.scienced
 
 <p float="left">
   <img src="https://github.com/tommygorham/modern-cpu-gpu-programming/blob/main/wiki-images/hpc_langs1.png" width="500" />
-  <img src="https://github.com/tommygorham/modern-cpu-gpu-programming/blob/main/wiki-images/HPC_lang2.png" width="600" hspace="20" />
+  <img src="https://github.com/tommygorham/modern-cpu-gpu-programming/blob/main/wiki-images/HPC_lang2.png" width="500"  />
 </p> 
 
 
