@@ -28,9 +28,8 @@ SYCL, etc.) -->
 **Getting started with Kokkkos
 <!--- Directions for identifying hardware components on a computational cluster --->
 
-
 **CPU-GPU Programming with Kokkos Design and Analysis**
-<!--- Matrix Multiplication ---> 
+Matrix Multiplication 
 <!--- Conway's Game of Life ---> 
 <!--- Monte Carlo Simulation ---> 
 <!--- Parallel Merge Sort ---> 
