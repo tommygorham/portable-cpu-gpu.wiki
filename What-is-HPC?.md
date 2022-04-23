@@ -19,9 +19,9 @@ The images below are from a [2020 systematic mapping study](https://www.scienced
 
 [Next: How Do Computers Solve Problems](https://github.com/tommygorham/modern-cpu-gpu-programming/wiki/How-do-computers-solve-problems%3F)
 
-<img src="https://github.com/tommygorham/modern-cpu-gpu-programming/blob/main/wiki-images/hpc_langs1.png" height="675px" align="left" hspace="10" />
+<img src="https://github.com/tommygorham/modern-cpu-gpu-programming/blob/main/wiki-images/hpc_langs1.png" height="625px" align="left" hspace="10" />
 
-<img src="https://github.com/tommygorham/modern-cpu-gpu-programming/blob/main/wiki-images/HPC_lang2.png" height ="525px" align="right" hspace="10" />
+<img src="https://github.com/tommygorham/modern-cpu-gpu-programming/blob/main/wiki-images/HPC_lang2.png" height ="425px" align="right" hspace="10" />
 
 
 
