@@ -20,7 +20,7 @@ The images below are from a [2020 systematic mapping study](https://www.scienced
 [Next: How Do Computers Solve Problems](https://github.com/tommygorham/modern-cpu-gpu-programming/wiki/How-do-computers-solve-problems%3F)
 
 <p float="left">
-  <img src="https://github.com/tommygorham/modern-cpu-gpu-programming/blob/main/wiki-images/hpc_langs1.png" width="500" />
+  <img src="https://github.com/tommygorham/modern-cpu-gpu-programming/blob/main/wiki-images/hpc_langs1.png" width="350" />
   <img src="https://github.com/tommygorham/modern-cpu-gpu-programming/blob/main/wiki-images/HPC_lang2.png" width="400"  />
 </p> 
 
