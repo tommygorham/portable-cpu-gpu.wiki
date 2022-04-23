@@ -15,9 +15,16 @@ Traditionally, HPC applications are written systems programming languages, such 
 
 3. Programmability (generally easier to code than Fortran and C). 
 
-The images below are from a 2020 systematic mapping study of programming languages for data-Intensive HPC applications. 
-
-Before moving on to the complicated makeup of high-performance compute systems that scientific applications run on to solve problems, lets first review how a singular CPU executes instructions. 
+The images below are from a [2020 systematic mapping study](https://www.sciencedirect.com/science/article/pii/S0167819119301759) of programming languages (left) and desired programming language features (right) for data-Intensive HPC applications. Before moving on to the complicated makeup of high-performance compute systems that scientific applications run on to solve problems, lets first review how a singular CPU executes instructions.
 
 [Next: How Do Computers Solve Problems](https://github.com/tommygorham/modern-cpu-gpu-programming/wiki/How-do-computers-solve-problems%3F)
+
+<img src="https://github.com/tommygorham/modern-cpu-gpu-programming/blob/main/wiki-images/hpc_langs1.png" height="675px" align="left" hspace="10" />
+
+<img src="https://github.com/tommygorham/modern-cpu-gpu-programming/blob/main/wiki-images/HPC_lang2.png" height ="525px" align="left" hspace="10" />
+
+
+
+
+
 
