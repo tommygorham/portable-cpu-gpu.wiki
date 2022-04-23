@@ -7,6 +7,16 @@ For now, the takeaway is simply
 ## Why do we need to solve problems faster? 
 Though computational power is increasing, so are computational problems and needs. For instance, problems that were once considered "out of reach" such as decoding the human genome, have been solved from past increases of computational power. Furthermore, many extremely complicated problems in various scientific fields are now being worked on through the creation and execution of high-performance scientific computing applications. [Here is a link to a personal favorite](https://www.humanbrainproject.eu/en/). 
 
+Traditionally, HPC applications are written systems programming languages, such as C, C++, and Fortran. This is because these languages are performance focused and sit lower, or closer, to the Operating System hierarchically. This project uses C++, in order to address three important aspects of HPC. 
+
+1. Performance (innately and through lazy evaluation/template metaprogramming)
+
+2. Portability (through abstractions and use of rich libraries)
+
+3. Programmability (generally easier to code than Fortran and C). 
+
+The images below are from a 2020 systematic mapping study of programming languages for data-Intensive HPC applications. 
+
 Before moving on to the complicated makeup of high-performance compute systems that scientific applications run on to solve problems, lets first review how a singular CPU executes instructions. 
 
 [Next: How Do Computers Solve Problems](https://github.com/tommygorham/modern-cpu-gpu-programming/wiki/How-do-computers-solve-problems%3F)
