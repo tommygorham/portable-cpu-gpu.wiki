@@ -13,7 +13,7 @@
 * [Overview of Kokkos](https://github.com/tommygorham/modern-cpu-gpu-programming/wiki/Overview-of-Kokkos)
 * [Building Kokkos with CMake](https://github.com/tommygorham/modern-cpu-gpu-programming#build-instructions)
 * [Common HPC Algorithms](https://github.com/tommygorham/modern-cpu-gpu-programming/wiki/Common-HPC-Algorithms)
-* [Architecture Specific Optimizations]
+* [Architecture Specific Optimizations](https://github.com/tommygorham/modern-cpu-gpu-programming/wiki/Architecture-Specific-Optimizaitons)
 * [Performance Results and Speedup]  
 
 <!--- Directions for identifying hardware components on a computational cluster --->
