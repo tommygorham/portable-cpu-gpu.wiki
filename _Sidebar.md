@@ -12,7 +12,7 @@
 **Getting Started with Kokkos**
 * [Overview of Kokkos](https://github.com/tommygorham/modern-cpu-gpu-programming/wiki/Overview-of-Kokkos)
 * [Building Kokkos with CMake](https://github.com/tommygorham/modern-cpu-gpu-programming#build-instructions)
-* [Common HPC Algorithms]
+* [Common HPC Algorithms](https://github.com/tommygorham/modern-cpu-gpu-programming/wiki/Common-HPC-Algorithms)
 * [Architecture Specific Optimizations]
 * [Performance Results and Speedup]  
 
