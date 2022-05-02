@@ -5,7 +5,7 @@
 **Fundamental Concepts**
 * [What is HPC?](https://github.com/tommygorham/modern-cpu-gpu-programming/wiki/What-is-HPC%3F)
 * [How Do Computers Solve Problems?](https://github.com/tommygorham/modern-cpu-gpu-programming/wiki/How-do-computers-solve-problems%3F)
-* [Serial to Parallel speedup example]
+* [Serial to Parallel speedup example](https://github.com/tommygorham/modern-cpu-gpu-programming/wiki/Serial-To-Parallel-Speedup-Example)
 * [Shared Memory Architecture]
 * Parallel hardware architectures and Programming Models 
 * [C++ and Parallel Programming](https://github.com/tommygorham/modern-cpu-gpu-programming/wiki/C---and-Parallel-Programming%3F)
