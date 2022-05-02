@@ -53,6 +53,8 @@ Put simply, [_parallel computing_](https://hpc.llnl.gov/documentation/tutorials/
 <img src="https://github.com/tommygorham/modern-cpu-gpu-programming/blob/main/wiki-images/parallelexecution.gif" width="600px"/>
 </p>
 
+[Next: Serial to Parallel speedup example](https://github.com/tommygorham/modern-cpu-gpu-programming/wiki/Serial-To-Parallel-Speedup-Example)
+
 ### References 
 [1] An Introduction to Parallel Programming by Peter S. Pacheco, Ch.1
 
