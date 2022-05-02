@@ -30,7 +30,7 @@ Note: Hard coding the indexing makes code less performance portable
 # 3. Use Max Threads supported or max threads per NUMA Region
 For instance, run **lscpu** in a Linux terminal to find the logical CPUs your machine has, and use this amount in your code.
 
-In the following Screenshot, I'm working on a machine with:
+In the Screenshot at the bottom of this page, I'm working on a machine with:
 * 40 physical CPUs
 * 20 physical CPUs per socket
 * Of these 20 CPUs per socket, each has 2 threads 
@@ -43,6 +43,9 @@ export OMP_NUM_THREADS=80
 ## Or by setting this at compile-time 
 --kokkos-numa=2
 --kokkos-threads=40 
+
+
+![firefly](https://user-images.githubusercontent.com/38857089/166338096-ac5bc56e-3299-4707-932f-1fc0398be4b2.png)
 
 
 
