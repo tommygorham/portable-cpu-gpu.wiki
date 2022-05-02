@@ -10,10 +10,10 @@
 * [Heterogenous Architectures](https://github.com/tommygorham/modern-cpu-gpu-programming/wiki/Heterogenous-Architectures)
 
 **Getting Started with Kokkos**
-[Overview of Kokkos]
-[Building Kokkos with CMake]
-[Common HPC Algorithms]
-[Architecture Specific Optimizations]
-[Performance Results and Speedup]  
+* [Overview of Kokkos]
+* [Building Kokkos with CMake]
+* [Common HPC Algorithms]
+* [Architecture Specific Optimizations]
+* [Performance Results and Speedup]  
 
 <!--- Directions for identifying hardware components on a computational cluster --->
