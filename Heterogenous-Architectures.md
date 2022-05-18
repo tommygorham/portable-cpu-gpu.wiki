@@ -4,7 +4,17 @@ In HPC, its common practice to offload expensive computations to vectorized acce
 <img src="https://github.com/tommygorham/modern-cpu-gpu-programming/blob/main/wiki-images/cpugpu.png" height="250px"/>
 </p>
 
-# Challenge 1 To Be Addressed
+# The GPU 
+A GPU, or, Graphics Processing Unit, is a compute resource that is responsible for the computationally expensive task of generating and rendering images to the screen. The initial idea of a GPU was to act as a secondary device to allow the CPU to offload this specialized rendering work. Because of this, GPUs had to be designed to perform many calculations very quickly in order to keep up with the stream of images needing to be displayed. For this reason, GPUs are designed to be highly parallel innately so that multiple parts of an image can be rendered at once, thus, reducing the total amount of time it took to render an image compared to the CPU. Today, GPU architectures enable GPUs to be utilized for a more generic workload than just rendering graphics. Offloading expensive computations such as machine learning, physics simulations, and linear algebra operations increase the performance of applications, as long as these computations are expensive enough to saturate all of the GPU cores.  
+
+## Basic Comparison: GPU vs CPU 
+**GPUs** are designed for high throughput which implies many threads per core = more performance. 
+**CPUs** are designed to reduce waiting for input time which means they are optimized for low latency. 
+ 
+In essence, a GPU does the same thing as CPU (e.g., add two numbers). However, GPUs have many more cores for processing expensive computations than the CPU, an should be used accordingly for parallel speed up. 
+
+
+# CPU-GPU Challenge 1 To Be Addressed
 One particular challenge that was mentioned in the [previous section](https://github.com/tommygorham/modern-cpu-gpu-programming/wiki/Shared-Memory-Architecture) is **optimizing data access patterns in CPU-GPU environments**. This is because these devices store data quite differently, and the data structure layouts in GPU memory often lead to sub-optimal performance for programs designed with a CPU memory interface. In other words, **application performance is highly sensitive to irregularity in memory access patterns.**
 
 ***
