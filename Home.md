@@ -33,3 +33,5 @@ Create a unified programming model to simplify modern HPC codes and solve the ab
 
 ## A Modern Solution 
 By utilizing Kokkos, _(a C/C++ Performance Portability Programming Model_) designed by [Sandia National Laboratories](https://www.sandia.gov/), we can address the problem of increasing heterogeneity seen in modern systems by abstracting diverse CPU and GPU targets without losing performance. 
+
+[Next: What is HPC?](https://github.com/tommygorham/modern-cpu-gpu-programming/wiki/What-is-HPC%3F)
