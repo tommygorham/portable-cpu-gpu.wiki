@@ -53,6 +53,15 @@ Put simply, [_parallel computing_](https://hpc.llnl.gov/documentation/tutorials/
 <img src="https://github.com/tommygorham/modern-cpu-gpu-programming/blob/main/wiki-images/parallelexecution.gif" width="600px"/>
 </p>
 
+
+## Computer Clusters
+
+A [computer cluster](https://www.liquidweb.com/blog/what-is-server-cluster/) is a set of connected computers that perform as a single system for the purpose of providing an inexpensive way to obtain even more parallel computing capabilities.When we create a cluster, the CPU cores and GPU accelerator(s) of a computer become the basic units of a much bigger system, which is called a _node_. Note that a cluster can exist anywhere between two personal computers connected in a simple two-node system, or a supercomputer with a complicated architecture such as the supercomputers listed [here](https://www.top500.org/lists/top500/2021/11/)
+
+Ultimately, the unifying characteristic of a cluster is the integration of highly replicated compute and communication components into
+a single system, with each node still able to operate independently. To see more about the cluster this project was built on, see [this page](https://wiki.simcenter.utc.edu/doku.php/clusters:firefly)
+
+
 [Next: Serial to Parallel speedup example](https://github.com/tommygorham/modern-cpu-gpu-programming/wiki/Serial-To-Parallel-Speedup-Example)
 
 ### References 
