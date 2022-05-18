@@ -53,3 +53,4 @@ Number of Physical Cores * Number of Threads per core = Number of Logical Cores
 speedup = Serial / Parallel
 speed up = 1.90 (about twice as fast with 2 Threads as opposed to 1) 
 
+[Next: Shared Memory Architecture](https://github.com/tommygorham/modern-cpu-gpu-programming/wiki/Shared-Memory-Architecture#features-of-a-shared-memory-program)
