@@ -1,8 +1,9 @@
 In the previous speedup example, we used [OpenMP](https://en.wikipedia.org/wiki/OpenMP), an API for writing multithreaded applications.
 
-An important note when designing high performance applications is that the parallel algorithm needs to effectively utilize the compute resources that derive from the memory architecture of the physical machine. To facilitate the development of appropriate solutions on numerous system architectures, parallel programming models exist as an abstraction for expressing algorithms with respect to the hardware. 
+An important note when designing high performance applications is that the parallel algorithm needs to effectively utilize the compute resources that derive from the memory architecture of the physical machine. OpenMP helps us effectively utilize the shared memory compute resources on the CPU by allowing us to tell the computer to "execute this part of the code in parallel." In essence, OpenMP is a [parallel programming model](https://en.wikipedia.org/wiki/Parallel_programming_model) for CPU parallel execution.
 
-There are several parallel programming models that are currently used HPC systems. 
+
+In order to facilitate the development of appropriate solutions on numerous system architectures, parallel programming models exist as an abstraction for expressing algorithms with respect to the hardware. There are several parallel programming models that are currently used HPC systems. 
 
 ![programmingmodels](https://user-images.githubusercontent.com/38857089/166310586-1437f9c5-154d-483f-a4cc-052753ebb72a.png)
 
@@ -23,6 +24,8 @@ processor the same way.
 * **Non Uniform address space multiprocessor (NUMA):** different memory regions have different access costs … think of memory segmented into “Near” and “Far” memory 
 
 ![numa](https://user-images.githubusercontent.com/38857089/166311686-66bc1848-76f2-4b3f-a51c-cf028e0f4265.png)
+
+For this project, I ran my code on a NUMA shared memory compute node with two numa regions. You can view some of the machine specs and these numa regions from the Linux Shell Command **lscpu** as seen [here](https://github.com/tommygorham/modern-cpu-gpu-programming/wiki/Architecture-Specific-Optimizaitons#or-by-setting-this-at-compile-time)
 
 # Features of a shared memory program
 
