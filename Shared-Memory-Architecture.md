@@ -40,3 +40,5 @@ For this project, I ran my code on a NUMA shared memory compute node with two nu
 * **Synchronization** can be used to protect such conflicts and assure correct results, but it is expensive
 
 * Memory access patterns can be optimized to reduce the need for synchronization
+
+[Next: Heterogenous System Architectures](https://github.com/tommygorham/modern-cpu-gpu-programming/wiki/Heterogenous-Architectures)
