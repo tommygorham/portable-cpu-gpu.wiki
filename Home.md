@@ -7,7 +7,7 @@ This wiki page exists to aid in understanding the appropriate topics and real-wo
 **For Intermediate Users:** After reading though this page start [_here_](https://github.com/tommygorham/modern-cpu-gpu-programming/wiki/What-is-HPC%3F) to go through the fundamental concepts in the wiki page. 
 
 
-**For Advanced Users:** or those that do not need an exposition, you can hop right in to the program source code [_here_](https://github.com/tommygorham/modern-cpu-gpu-programming/tree/main/Program1), the performance analysis [_here_](https://github.com/tommygorham/modern-cpu-gpu-programming/tree/main/Performance-Results), or you can jump to the [_build instructions here_](https://github.com/tommygorham/modern-cpu-gpu-programming#build-instructions) to reproduce this analysis on a cluster of your own. Lastly, please do not hesitate to let me know how your results compare! 
+**For Advanced Users:** or those that do not need an exposition, you can hop right in to the program source code [_here_](https://github.com/tommygorham/modern-cpu-gpu-programming), the performance analysis [_here_](https://github.com/tommygorham/modern-cpu-gpu-programming/tree/main/Performance-Results), or you can jump to the [_build instructions here_](https://github.com/tommygorham/modern-cpu-gpu-programming#build-instructions) to reproduce this analysis on a cluster of your own. Lastly, please do not hesitate to let me know how your results compare! 
 
 ## Essential Prerequisite
 * A firm understanding C++ or C
