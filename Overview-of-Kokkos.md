@@ -8,8 +8,28 @@ As modern HPC systems, namely supercomputers, increase in scale and heterogeneit
 ## How? 
 By utilizing Kokkos, (a C/C++ Performance Portability Programming Model) designed by Sandia National Laboratories, we can address the problem of increasing heterogeneity seen in modern systems by abstracting diverse CPU and GPU targets without losing performance. Kokkos automatically optimizes memory access by mapping parallel work indices and multidimensional array layout optimally for the architecture.
 
-## No really, HOW?! 
-Kokkos has an incredible [wiki page](https://github.com/kokkos/kokkos/wiki) that enabled me to
+## No really, HOW?! (E.g., Going from OpenMP To Kokkos) 
+### OpenMP Compute Pi
+``` cpp
+#pragma omp parallel // begin parallel section 
+{
+    #pragma omp for reduction(+:sum)
+    for(int i=0; i < N; ++i) { 
+        sum += 4.0/(1.0+((i+0.5)*step) * ((i+0.5)*step));
+        } 
+}    
+est = step*sum; 
+```
+### Kokkos Compute Pi 
+``` cpp
+// begin parallel section
+Kokkos::parallel_reduce("compute_pi", N, [=] (const int i, double& update){
+    update += 4.0/(1.0+((i+0.5)*step) * ((i+0.5)*step)) ;
+    },sum);
+est = step*sum; 
+```
+
+Kokkos also has an incredible [wiki page](https://github.com/kokkos/kokkos/wiki) that enabled me to
 * [Build the environment](https://github.com/kokkos/kokkos/blob/master/BUILD.md)
 * [Initialize the Environment](https://github.com/kokkos/kokkos/wiki/Initialization)
 * [Express Hardware-agnostic Parallelism](https://github.com/kokkos/kokkos/wiki/ParallelDispatch) 
