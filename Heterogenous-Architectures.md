@@ -1,15 +1,34 @@
+ * While the **CPU** is designed to excel at executing a sequence of operations, called a thread,
+ as fast as possible, it can only execute a few tens of these threads in parallel. 
+ 
+ * **GPU**s however are designed to excel at executing thousands of them in parallel, amortizing the 
+ slower single-thread performance to achieve greater throughput.
+
+![cpugpu](https://user-images.githubusercontent.com/38857089/187094538-ae44389d-9c3d-419f-8d1f-09af334ca347.png)
+
+
 In HPC, its common practice to offload expensive computations to vectorized accelerators such as GPUs as a means for [fine-grained parallelism](https://en.wikipedia.org/wiki/Granularity_(parallel_computing)). Machines that contain at least one accelerator, such as [Sierra](https://hpc.llnl.gov/hardware/compute-platforms/sierra) or [Summit](https://www.ibm.com/thought-leadership/summit-supercomputer/) are considered to have **heterogenous (CPU-GPU) architectures,** in that they contain different types of computational units. Heterogeneous memory systems provide the potential benefit of significantly increasing system performance and reducing power consumption at the cost of complexity in their architectures.
 
 <p align="center"> 
 <img src="https://github.com/tommygorham/modern-cpu-gpu-programming/blob/main/wiki-images/cpugpu.png" height="250px"/>
 </p>
 
+
+
 # The GPU 
-A GPU, or, Graphics Processing Unit, is a compute resource that is responsible for the computationally expensive task of generating and rendering images to the screen. The initial idea of a GPU was to act as a secondary device to allow the CPU to offload this specialized rendering work. Because of this, GPUs had to be designed to perform many calculations very quickly in order to keep up with the stream of images needing to be displayed. For this reason, GPUs are designed to be highly parallel innately so that multiple parts of an image can be rendered at once, thus, reducing the total amount of time it took to render an image compared to the CPU. Today, GPU architectures enable GPUs to be utilized for a more generic workload than just rendering graphics. Offloading expensive computations such as machine learning, physics simulations, and linear algebra operations increase the performance of applications, as long as these computations are expensive enough to saturate all of the GPU cores.  
+* 'Graphics Processing Unit' 
+* Responsible for the computationally expensive task of generating and rendering images to the screen
+*  The initial idea of a GPU was to act as a secondary device to allow the CPU to offload this specialized rendering work. Because of this, GPUs had to be designed to perform many calculations very quickly in order to keep up with the stream of images needing to be displayed. For this reason, GPUs are designed to be highly parallel innately so that multiple parts of an image can be rendered at once, thus, reducing the total amount of time it took to render an image compared to the CPU. Today, GPU architectures enable GPUs to be utilized for a more generic workload than just rendering graphics. Offloading expensive computations such as machine learning, physics simulations, and linear algebra operations increase the performance of applications, as long as these computations are expensive enough to saturate all of the GPU cores.  
 
 ## Basic Comparison: GPU vs CPU 
-**GPUs** are designed for high throughput which implies many threads per core = more performance. 
-**CPUs** are designed to reduce waiting for input time which means they are optimized for low latency. 
+**GPUs** are designed for processing massively parallel operations
+* GPUs have more computational throughput and memory bandwith than CPUs
+* computational throughput (measured in GFLOPS) implies many threads per core = more performance. 
+* Data processing transistors as opposed to data caching
+
+**CPUs** are designed to reduce waiting for input time
+* This means they are optimized for low latency 
+* memory caching transistors as opposed to data processing  
  
 In essence, a GPU does the same thing as CPU (e.g., add two numbers). However, GPUs have many more cores for processing expensive computations than the CPU, an should be used accordingly for parallel speed up. 
 
